@@ -1,0 +1,229 @@
+.blog-container {
+  width: 100%;
+}
+
+/* Blog Banner Section */
+.blog-banner-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 130px 0;
+}
+.blog-banner-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+  padding: 0 16px;
+}
+.banner-para-blog {
+  max-width: 847px;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: center;
+}
+.heading-first-blog {
+  color: rgb(237, 186, 4);
+  font-size: 96px;
+  font-weight: 600;
+  line-height: 109px;
+}
+
+/* Section 2 */
+.blog-section {
+  padding-bottom: 130px;
+}
+.blogs-container {
+  padding: 0 16px;
+}
+.heading-two-blog {
+  color: rgb(0, 0, 0);
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 72px;
+}
+.highlight-text-blog {
+  color: rgb(237, 186, 4);
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 72px;
+}
+.blog-section-para {
+  max-width: 616px;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+.blog-header-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 64px;
+}
+.blog-sub-section {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+.blog-item {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(163, 163, 163);
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+.blog-info-container {
+  padding: 16px;
+}
+.heading-six-blog {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  margin-top: 12px;
+}
+.blog-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.main-info-blog {
+  display: flex;
+  gap: 12px;
+}
+.main-info-blog p, span {
+  color: rgb(5, 0, 255);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.blog-simple-para {
+  max-width: 432px;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  margin-top: 12px;
+}
+.blog-btn-section {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-top: 12px;
+}
+.blog-btn {
+  width: 108px;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(5, 0, 255);
+  background-color: #E8EAF6;
+  border: none;
+  border-radius: 9999px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.blog-info-container a {
+  text-decoration: none;
+}
+
+
+
+@media only screen and (max-width:1279px) {
+  .blog-sub-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media only screen and (max-width:1023px) {
+  .blog-section {
+    padding-bottom: 64px;
+  }
+  .blog-banner-section {
+    padding: 64px 0;
+  }
+  .blog-section-para {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .main-info-blog p, span {
+    font-size: 16px;
+    line-height: 16px;
+  }
+  .heading-six-blog {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+  }
+  .blog-simple-para {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .blog-btn {
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 500;
+  }
+  .heading-first-blog {
+    font-size: 36px;
+    line-height: 41px;
+  }
+  .banner-para-blog {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .heading-two-blog {
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .highlight-text-blog {
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .blog-header-section {
+    text-align: center;
+  }
+  .blog-sub-section {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+
+
+@media only screen and (min-width:768px) {
+  .blog-section {
+    max-width: 768px;
+    margin: 0 auto;
+  }
+}
+
+
+@media only screen and (min-width:1024px) {
+  .blog-section {
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+  .blog-sub-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (min-width:1280px) {
+  .blog-section {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  .blog-sub-section {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
